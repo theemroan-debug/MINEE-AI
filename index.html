@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d18"><meta name="description" content="MINE AI — your personal AI assistant">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>MINE AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand"><div class="orb">✦</div><div><b>MINE AI</b><small>Your personal super assistant</small></div></div><button id="settingsBtn" class="iconbtn" aria-label="Settings">⚙</button></header>
+  <main>
+    <section class="welcome" id="welcome"><div class="hero-orb">✦</div><p class="eyebrow">PERSONAL AI • READY</p><h1>What can I help<br>you with today?</h1><p class="muted">Ask anything, plan your day, create content or get things done.</p>
+      <div class="quick">
+       <button data-prompt="Create a practical daily productivity plan for me.">✧ Plan my day</button>
+       <button data-prompt="Give me 10 original YouTube Shorts ideas with hooks.">▣ Create content</button>
+       <button data-prompt="Explain artificial intelligence in simple words with examples.">◎ Learn something</button>
+       <button data-prompt="Help me brainstorm a small online business I can start for free.">↗ Business ideas</button>
+      </div>
+    </section>
+    <section id="chat" class="chat" aria-live="polite"></section>
+  </main>
+  <div class="composer-wrap"><div class="tools"><span id="status">● Local features ready</span><button id="voiceBtn">🎙 Voice</button><button id="speakBtn">🔊 Read replies</button></div>
+   <div class="composer"><textarea id="prompt" rows="1" placeholder="Message MINE AI…"></textarea><button id="send" aria-label="Send">➤</button></div>
+   <div class="foot">MINE AI can make mistakes. Check important information.</div>
+  </div>
+</div>
+<dialog id="settings">
+ <div class="dialog-head"><h2>Settings</h2><button id="closeSettings" class="iconbtn">✕</button></div>
+ <label for="apiKey">Gemini API key <span class="muted"> (optional, enables AI chat)</span></label>
+ <input id="apiKey" type="password" placeholder="Paste your API key">
+ <p class="hint">Get a key free from Google AI Studio. It is stored only in this browser on this device. Do not share your key or publish it in a public app.</p>
+ <label for="model">Model</label><input id="model" value="gemini-2.5-flash">
+ <div class="setting-actions"><button id="saveSettings" class="primary">Save settings</button><button id="clearChat" class="secondary">Clear chat</button></div>
+ <p class="hint">Without a key, MINE AI still has local tools: calculator, date/time, notes, tasks, voice input and web-search shortcuts. It cannot provide full AI reasoning offline.</p>
+</dialog>
+<script src="app.js"></script>
+</body></html>
